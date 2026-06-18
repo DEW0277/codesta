@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Codesta — Digital Products That Drive Growth</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+<!-- ═══════════════════════════════════════════
+                NAVIGATION
+═══════════════════════════════════════════ -->
+<nav class="navbar" id="navbar">
+    <div class="nav-container">
+        <a class="logo" onclick="scrollToSection('home')">
+            <svg viewBox="0 0 40 40"><rect width="40" height="40" rx="12" fill="#FFFFFF"/><text x="50%" y="54%" dominant-baseline="middle" text-anchor="middle" fill="#0A0A0A" font-size="22" font-weight="800">C</text></svg>
+            <span class="logo-text">Codesta<span class="logo-dot">.</span></span>
+        </a>
+        <button class="hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#" onclick="scrollToSection('home')">Home</a></li>
+            <li class="dropdown">
+                <a href="#" onclick="toggleDropdown(event)">Services <i class="fas fa-chevron-down" style="font-size:10px;margin-left:6px"></i></a>
+                <div class="dropdown-menu">
+                    <a href="#" onclick="scrollToSection('services')"><i class="fas fa-globe"></i> Web Development</a>
+                    <a href="#" onclick="scrollToSection('services')"><i class="fas fa-mobile-alt"></i> Mobile Apps</a>
+                    <a href="#" onclick="scrollToSection('services')"><i class="fas fa-brain"></i> AI & Machine Learning</a>
+                    <a href="#" onclick="scrollToSection('services')"><i class="fas fa-pencil-ruler"></i> UI/UX Design</a>
+                    <a href="#" onclick="scrollToSection('services')"><i class="fas fa-cloud"></i> Cloud & DevOps</a>
+                    <a href="#" onclick="scrollToSection('services')"><i class="fas fa-chart-line"></i> Digital Consulting</a>
+                </div>
+            </li>
+            <li><a href="#" onclick="scrollToSection('portfolio')">Work</a></li>
+            <li><a href="#" onclick="scrollToSection('process')">Process</a></li>
+            <li><a href="#" onclick="scrollToSection('team')">Team</a></li>
+            <li><a href="#" onclick="scrollToSection('pricing')">Pricing</a></li>
+            <li><a href="#" onclick="scrollToSection('blog')">Blog</a></li>
+            <li><a href="#" onclick="scrollToSection('faq')">FAQ</a></li>
+            <li><a href="tel:+998955727777">+998 95 572 77 77</a></li>
+            <li><button class="btn-primary" onclick="openMessage()">Get in touch</button></li>
+        </ul>
+    </div>
+</nav>
+
+<!-- ═══════════════════════════════════════════
+                    HERO
+═══════════════════════════════════════════ -->
+<section class="hero" id="home">
+    <div class="hero-content">
+        <h1>We design & build <span>digital products</span> that drive growth</h1>
+        <p>A team of 50+ engineers, designers, and strategists delivering world‑class software to companies in 20+ countries across 4 continents.</p>
+        <div class="hero-buttons">
+            <button class="btn-lg" onclick="openMessage()">Start a project →</button>
+            <button class="btn-outline-lg" onclick="scrollToSection('portfolio')">View our work</button>
+        </div>
+        <div class="hero-stats">
+            <div><strong>500+</strong><span>Projects shipped</span></div>
+            <div><strong>98%</strong><span>Client satisfaction</span></div>
+            <div><strong>50+</strong><span>Team members</span></div>
+            <div><strong>15+</strong><span>Years experience</span></div>
+        </div>
+    </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+                COUNTER SECTION
+═══════════════════════════════════════════ -->
+<section class="counter-section">
+    <div class="container">
+        <div class="counter-grid">
+            <div class="counter-item" data-aos="fade-up"><h3>500+</h3><p>Projects Delivered</p></div>
+            <div class="counter-item" data-aos="fade-up" data-aos-delay="100"><h3>50+</h3><p>Expert Engineers</p></div>
+            <div class="counter-item" data-aos="fade-up" data-aos-delay="200"><h3>98%</h3><p>Client Retention</p></div>
+            <div class="counter-item" data-aos="fade-up" data-aos-delay="300"><h3>20+</h3><p>Countries Served</p></div>
+        </div>
+    </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+                SERVICES SECTION
+═══════════════════════════════════════════ -->
+<section class="section" id="services">
+    <div class="container">
+        <div class="section-header">
+            <div class="section-label">What we do</div>
+            <h2 class="section-title">End‑to‑end digital services</h2>
+            <p class="section-subtitle">From strategy to deployment, we cover the entire product lifecycle with precision and care.</p>
+        </div>
+        <div class="grid-3">
+            <div class="card" data-aos="fade-up"><div class="card-icon"><i class="fas fa-globe"></i></div><h3>Web Development</h3><p>Custom websites, SaaS platforms, and enterprise portals built with React, Next.js, TypeScript, and Node.js. Fast, secure, SEO‑optimized solutions for every business need.</p></div>
+            <div class="card" data-aos="fade-up" data-aos-delay="100"><div class="card-icon"><i class="fas fa-mobile-alt"></i></div><h3>Mobile Apps</h3><p>Native & cross‑platform iOS / Android applications using Flutter and React Native. 100+ apps published with 4.8★ average rating and millions of downloads worldwide.</p></div>
+            <div class="card" data-aos="fade-up" data-aos-delay="200"><div class="card-icon"><i class="fas fa-brain"></i></div><h3>AI & Machine Learning</h3><p>Custom NLP, computer vision, recommendation engines, and predictive models. 50+ AI solutions deployed in production across healthcare, finance, and e‑commerce.</p></div>
+            <div class="card" data-aos="fade-up" data-aos-delay="300"><div class="card-icon"><i class="fas fa-pencil-ruler"></i></div><h3>UI / UX Design</h3><p>User research, wireframing, prototyping, and high‑fidelity interfaces. Human‑centered design that increases conversion rates and user retention significantly.</p></div>
+            <div class="card" data-aos="fade-up" data-aos-delay="400"><div class="card-icon"><i class="fas fa-cloud"></i></div><h3>Cloud & DevOps</h3><p>Infrastructure on AWS, Azure & GCP with CI/CD pipelines, Docker, Kubernetes, and 24/7 monitoring. We guarantee 99.9% uptime for all production deployments.</p></div>
+            <div class="card" data-aos="fade-up" data-aos-delay="500"><div class="card-icon"><i class="fas fa-chart-line"></i></div><h3>Digital Consulting</h3><p>Technology audits, architecture reviews, and strategic roadmaps. Helping enterprises and startups navigate complex digital transformation successfully.</p></div>
+        </div>
+    </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+                PORTFOLIO SECTION
+═══════════════════════════════════════════ -->
+<section class="section" id="portfolio">
+    <div class="container">
+        <div class="section-header">
+            <div class="section-label">Selected work</div>
+            <h2 class="section-title">Projects we're proud of</h2>
+            <p class="section-subtitle">A glimpse into our recent partnerships with leading companies worldwide.</p>
+        </div>
+        <div class="grid-3">
+            <div class="card" data-aos="fade-up" style="padding:0;overflow:hidden;cursor:default">
+                <div style="height:240px;background:linear-gradient(135deg,#1E3A8A,#3B82F6);display:flex;align-items:center;justify-content:center;font-size:64px">🏦</div>
+                <div style="padding:36px"><h3>Tashkent City Bank</h3><p>Complete digital banking transformation — mobile app, web portal, admin dashboard, and payment gateway. Serving 500k+ users with 99.99% uptime and 35% higher satisfaction rates.</p></div>
+            </div>
+            <div class="card" data-aos="fade-up" data-aos-delay="100" style="padding:0;overflow:hidden;cursor:default">
+                <div style="height:240px;background:linear-gradient(135deg,#064E3B,#10B981);display:flex;align-items:center;justify-content:center;font-size:64px">🛒</div>
+                <div style="padding:36px"><h3>Uzum Market</h3><p>Enterprise e‑commerce ecosystem with 1M+ products, AI‑powered recommendations, and multi‑vendor management. Achieved 3x revenue growth within the first year of launch.</p></div>
+            </div>
+            <div class="card" data-aos="fade-up" data-aos-delay="200" style="padding:0;overflow:hidden;cursor:default">
+                <div style="height:240px;background:linear-gradient(135deg,#7F1D1D,#EF4444);display:flex;align-items:center;justify-content:center;font-size:64px">🏥</div>
+                <div style="padding:36px"><h3>MedLife AI</h3><p>Deep‑learning diagnostic tool achieving 98% accuracy on medical imaging. Deployed across 50+ hospitals in Central Asia, reducing diagnosis time by 60% and improving patient outcomes.</p></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+                PROCESS SECTION
+═══════════════════════════════════════════ -->
+<section class="section" id="process">
+    <div class="container">
+        <div class="section-header">
+            <div class="section-label">How we work</div>
+            <h2 class="section-title">Our proven process</h2>
+            <p class="section-subtitle">A methodology refined over 500+ projects that ensures consistent, high‑quality results on every engagement.</p>
+        </div>
+        <div class="grid-4">
+            <div class="process-step" data-aos="fade-up"><div class="process-number">1</div><h3>Discovery</h3><p>We dive deep into your business objectives, user needs, and market context to define the right problem to solve and set clear success metrics.</p></div>
+            <div class="process-step" data-aos="fade-up" data-aos-delay="100"><div class="process-number">2</div><h3>Strategy</h3><p>Our architects design a detailed technical blueprint, select the optimal technology stack, and create a sprint‑based roadmap aligned with your goals.</p></div>
+            <div class="process-step" data-aos="fade-up" data-aos-delay="200"><div class="process-number">3</div><h3>Build</h3><p>Our cross‑functional team executes in 2‑week agile sprints with continuous integration, regular demos, and transparent progress tracking.</p></div>
+            <div class="process-step" data-aos="fade-up" data-aos-delay="300"><div class="process-number">4</div><h3>Scale</h3><p>We launch with confidence, monitor performance in real‑time, gather user feedback, and continuously iterate to drive growth and engagement.</p></div>
+        </div>
+    </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+                TEAM SECTION
+═══════════════════════════════════════════ -->
+<section class="section" id="team">
+    <div class="container">
+        <div class="section-header">
+            <div class="section-label">Our team</div>
+            <h2 class="section-title">Meet the experts</h2>
+            <p class="section-subtitle">50+ passionate engineers, designers, and strategists dedicated to delivering exceptional results.</p>
+        </div>
+        <div class="grid-3">
+            <div class="team-card" data-aos="fade-up"><div class="team-avatar">JK</div><h3>Jamshid Karimov</h3><p>CEO & Founder<br>15+ years in tech, ex‑Google</p></div>
+            <div class="team-card" data-aos="fade-up" data-aos-delay="100"><div class="team-avatar">MA</div><h3>Madina Azimova</h3><p>Chief Technology Officer<br>Full‑stack expert, AI enthusiast</p></div>
+            <div class="team-card" data-aos="fade-up" data-aos-delay="200"><div class="team-avatar">DR</div><h3>Dilshod Rahimov</h3><p>Lead Product Designer<br>UI/UX award winner 2025</p></div>
+            <div class="team-card" data-aos="fade-up" data-aos-delay="300"><div class="team-avatar">ST</div><h3>Sevara Toxtayeva</h3><p>AI Research Lead<br>PhD in Machine Learning</p></div>
+            <div class="team-card" data-aos="fade-up" data-aos-delay="400"><div class="team-avatar">BA</div><h3>Bobur Aliyev</h3><p>Senior Full‑Stack Developer<br>10+ years in web & mobile</p></div>
+            <div class="team-card" data-aos="fade-up" data-aos-delay="500"><div class="team-avatar">NK</div><h3>Nilufar Karimova</h3><p>Marketing Director<br>Growth strategy specialist</p></div>
+        </div>
+    </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+            TECHNOLOGIES SECTION
+═══════════════════════════════════════════ -->
+<section class="section" id="technologies">
+    <div class="container">
+        <div class="section-header">
+            <div class="section-label">Our stack</div>
+            <h2 class="section-title">Technologies we use</h2>
+            <p class="section-subtitle">Modern, battle‑tested tools that help us deliver robust and scalable solutions.</p>
+        </div>
+        <div class="tech-tags" data-aos="fade-up">
+            <span class="tech-tag">React</span><span class="tech-tag">Next.js</span><span class="tech-tag">TypeScript</span><span class="tech-tag">Node.js</span><span class="tech-tag">Python</span><span class="tech-tag">TensorFlow</span><span class="tech-tag">Flutter</span><span class="tech-tag">React Native</span><span class="tech-tag">AWS</span><span class="tech-tag">Azure</span><span class="tech-tag">GCP</span><span class="tech-tag">Docker</span><span class="tech-tag">Kubernetes</span><span class="tech-tag">PostgreSQL</span><span class="tech-tag">MongoDB</span><span class="tech-tag">Redis</span><span class="tech-tag">GraphQL</span><span class="tech-tag">Figma</span><span class="tech-tag">Git</span><span class="tech-tag">CI/CD</span>
+        </div>
+    </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+            TESTIMONIALS SECTION
+═══════════════════════════════════════════ -->
+<section class="section" id="testimonials">
+    <div class="container">
+        <div class="section-header">
+            <div class="section-label">Testimonials</div>
+            <h2 class="section-title">Trusted by industry leaders</h2>
+            <p class="section-subtitle">Don't take our word for it — hear directly from our clients about their experience.</p>
+        </div>
+        <div class="grid-3">
+            <div class="testimonial-card" data-aos="fade-up"><q>Codesta completely transformed our digital banking experience. Their engineering team is world‑class — we achieved 200% growth in user engagement within just 3 months of launch.</q><div class="testimonial-author"><div class="avatar">AK</div><div><strong>Aziz Karimov</strong><small>CEO, TechBank Uzbekistan</small></div></div></div>
+            <div class="testimonial-card" data-aos="fade-up" data-aos-delay="100"><q>They delivered our marketplace platform ahead of schedule with exceptional quality. The best technology partner we've worked with in over 10 years of running our business.</q><div class="testimonial-author"><div class="avatar">NS</div><div><strong>Nilufar Saidova</strong><small>Founder & CEO, Uzum Market</small></div></div></div>
+            <div class="testimonial-card" data-aos="fade-up" data-aos-delay="200"><q>Their AI diagnostic solution revolutionized our radiology department. Accuracy jumped to 98% while operational costs dropped by 40%. A truly remarkable engineering achievement.</q><div class="testimonial-author"><div class="avatar">DR</div><div><strong>Dr. Dilshod Rahimov</strong><small>Medical Director, MedLife Hospital</small></div></div></div>
+        </div>
+    </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+                PRICING SECTION (narxlar $1000 dan oshmaydi)
+═══════════════════════════════════════════ -->
+<section class="section" id="pricing">
+    <div class="container">
+        <div class="section-header">
+            <div class="section-label">Pricing</div>
+            <h2 class="section-title">Flexible engagement models</h2>
+            <p class="section-subtitle">Transparent pricing designed to fit your project scope and budget — all under $1000.</p>
+        </div>
+        <div class="grid-3">
+            <div class="pricing-card" data-aos="fade-up">
+                <h3>Starter</h3>
+                <p style="color:var(--text-secondary)">For MVPs and small projects</p>
+                <div class="pricing-price">$499<span>+</span></div>
+                <ul class="pricing-features">
+                    <li><i class="fas fa-check"></i> Up to 3 pages/screens</li>
+                    <li><i class="fas fa-check"></i> Basic UI/UX design</li>
+                    <li><i class="fas fa-check"></i> Frontend development</li>
+                    <li><i class="fas fa-check"></i> 2 weeks delivery</li>
+                    <li><i class="fas fa-check"></i> 1 month support</li>
+                </ul>
+                <button class="btn-lg" style="width:100%" onclick="openMessage()">Get started</button>
+            </div>
+            <div class="pricing-card featured" data-aos="fade-up" data-aos-delay="100">
+                <h3>Professional</h3>
+                <p style="color:var(--text-secondary)">For growing businesses</p>
+                <div class="pricing-price">$799<span>+</span></div>
+                <ul class="pricing-features">
+                    <li><i class="fas fa-check"></i> Up to 10 pages/screens</li>
+                    <li><i class="fas fa-check"></i> Full UI/UX design</li>
+                    <li><i class="fas fa-check"></i> Full‑stack development</li>
+                    <li><i class="fas fa-check"></i> API integration</li>
+                    <li><i class="fas fa-check"></i> 1 month delivery</li>
+                    <li><i class="fas fa-check"></i> 3 months support</li>
+                </ul>
+                <button class="btn-lg" style="width:100%;background:var(--primary);color:white" onclick="openMessage()">Get started</button>
+            </div>
+            <div class="pricing-card" data-aos="fade-up" data-aos-delay="200">
+                <h3>Enterprise</h3>
+                <p style="color:var(--text-secondary)">For complex platforms</p>
+                <div class="pricing-price">$999<span>+</span></div>
+                <ul class="pricing-features">
+                    <li><i class="fas fa-check"></i> Unlimited pages/screens</li>
+                    <li><i class="fas fa-check"></i> Advanced UI/UX + research</li>
+                    <li><i class="fas fa-check"></i> Full‑stack + AI integration</li>
+                    <li><i class="fas fa-check"></i> Cloud infrastructure setup</li>
+                    <li><i class="fas fa-check"></i> 2 months delivery</li>
+                    <li><i class="fas fa-check"></i> 6 months priority support</li>
+                </ul>
+                <button class="btn-lg" style="width:100%" onclick="openMessage()">Get started</button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+                BLOG SECTION
+═══════════════════════════════════════════ -->
+<section class="section" id="blog">
+    <div class="container">
+        <div class="section-header">
+            <div class="section-label">Blog</div>
+            <h2 class="section-title">Latest insights</h2>
+            <p class="section-subtitle">Thoughts on technology, design, and digital transformation from our team.</p>
+        </div>
+        <div class="grid-3">
+            <div class="blog-card" data-aos="fade-up">
+                <div class="blog-image" style="background:linear-gradient(135deg,#1E3A8A,#3B82F6)">
+                    <span class="blog-category">Technology</span>
+                </div>
+                <div class="blog-info">
+                    <h3>Why Next.js Is the Future of Web Development</h3>
+                    <p>Exploring server components, streaming, and the new React paradigm that's changing how we build for the web.</p>
+                    <div class="blog-meta"><span><i class="far fa-calendar"></i> June 2026</span><span><i class="far fa-clock"></i> 8 min read</span></div>
+                </div>
+            </div>
+            <div class="blog-card" data-aos="fade-up" data-aos-delay="100">
+                <div class="blog-image" style="background:linear-gradient(135deg,#064E3B,#10B981)">
+                    <span class="blog-category">Design</span>
+                </div>
+                <div class="blog-info">
+                    <h3>Human‑Centered Design: A Practical Framework</h3>
+                    <p>How we apply design thinking to create products that users love — from research to final pixel.</p>
+                    <div class="blog-meta"><span><i class="far fa-calendar"></i> May 2026</span><span><i class="far fa-clock"></i> 6 min read</span></div>
+                </div>
+            </div>
+            <div class="blog-card" data-aos="fade-up" data-aos-delay="200">
+                <div class="blog-image" style="background:linear-gradient(135deg,#7F1D1D,#EF4444)">
+                    <span class="blog-category">AI</span>
+                </div>
+                <div class="blog-info">
+                    <h3>Deploying ML Models in Production: Lessons Learned</h3>
+                    <p>Real‑world insights from deploying 50+ machine learning models across healthcare and finance.</p>
+                    <div class="blog-meta"><span><i class="far fa-calendar"></i> April 2026</span><span><i class="far fa-clock"></i> 10 min read</span></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+                FAQ SECTION
+═══════════════════════════════════════════ -->
+<section class="section" id="faq">
+    <div class="container">
+        <div class="section-header">
+            <div class="section-label">FAQ</div>
+            <h2 class="section-title">Common questions</h2>
+        </div>
+        <div style="max-width:750px;margin:0 auto">
+            <div class="faq-item" onclick="this.classList.toggle('active')"><h3>What services does Codesta offer? <i class="fas fa-plus"></i></h3><p>We provide web development, mobile app development, AI/ML solutions, UI/UX design, cloud infrastructure setup, and digital consulting. Our team covers the entire product lifecycle — from initial concept to scaling in production.</p></div>
+            <div class="faq-item" onclick="this.classList.toggle('active')"><h3>What is a typical project timeline? <i class="fas fa-plus"></i></h3><p>MVP development typically takes 2–4 weeks. Full platforms require 2–3 months, while enterprise solutions may span 3–6 months. We provide detailed milestones with weekly progress updates throughout the engagement.</p></div>
+            <div class="faq-item" onclick="this.classList.toggle('active')"><h3>Do you offer post‑launch support and maintenance? <i class="fas fa-plus"></i></h3><p>Absolutely. Every project includes 3 months of complimentary support. We also offer extended 24/7 maintenance plans with guaranteed response times for mission‑critical applications.</p></div>
+            <div class="faq-item" onclick="this.classList.toggle('active')"><h3>Which technologies and frameworks do you specialize in? <i class="fas fa-plus"></i></h3><p>Our core stack includes React, Next.js, TypeScript, Node.js, Python, TensorFlow, Flutter, React Native, PostgreSQL, MongoDB, AWS, Azure, GCP, Docker, and Kubernetes. We continuously evaluate and adopt new tools that add value.</p></div>
+            <div class="faq-item" onclick="this.classList.toggle('active')"><h3>How do I start a project with Codesta? <i class="fas fa-plus"></i></h3><p>Simply call us at +998 95 572 77 77, send a Telegram message, or email hello@codesta.ai. We'll schedule a free, no‑obligation consultation within 24 hours to understand your needs and propose the best approach.</p></div>
+            <div class="faq-item" onclick="this.classList.toggle('active')"><h3>Do you work with early‑stage startups? <i class="fas fa-plus"></i></h3><p>Yes, we love working with startups! We offer special MVP packages starting at $499 and provide technology advisory to help founders validate ideas, build quickly, and iterate based on real user feedback. Many of our long‑term enterprise clients began as startup projects.</p></div>
+            <div class="faq-item" onclick="this.classList.toggle('active')"><h3>How do you ensure project quality and security? <i class="fas fa-plus"></i></h3><p>Quality is embedded in our process through code reviews, automated testing (unit, integration, E2E), CI/CD pipelines, and regular security audits. We follow OWASP guidelines and implement best practices for data protection and compliance.</p></div>
+            <div class="faq-item" onclick="this.classList.toggle('active')"><h3>Can you work with our existing development team? <i class="fas fa-plus"></i></h3><p>Certainly! We frequently collaborate with in‑house teams — providing specialized expertise, augmenting capacity, or taking ownership of specific modules while integrating seamlessly with your existing workflows and tools.</p></div>
+        </div>
+    </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+                CTA SECTION
+═══════════════════════════════════════════ -->
+<section class="cta-section">
+    <div class="container" style="position:relative;z-index:2">
+        <h2 style="font-size:clamp(40px,6vw,56px);font-weight:900;letter-spacing:-1.5px;margin-bottom:18px">Ready to build something great?</h2>
+        <p style="font-size:20px;color:var(--text-secondary);margin-bottom:40px">Let's discuss your project. No commitments — just a conversation about how we can help bring your vision to life.</p>
+        <button class="btn-lg" onclick="openMessage()">Start a conversation →</button>
+    </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+                CONTACT SECTION
+═══════════════════════════════════════════ -->
+<section class="section" id="contact">
+    <div class="container">
+        <div class="section-header">
+            <div class="section-label">Contact</div>
+            <h2 class="section-title">Let's talk</h2>
+            <p class="section-subtitle">We'd love to hear about your project and explore how we can help you succeed.</p>
+        </div>
+        <div style="max-width:550px;margin:0 auto;position:relative;z-index:2">
+            <div class="info-item"><i class="fas fa-phone"></i> +998 95 572 77 77</div>
+            <div class="info-item"><i class="fas fa-envelope"></i> hello@codesta.ai</div>
+            <div class="info-item"><i class="fas fa-map-marker-alt"></i> Tashkent, Amir Temur 24, Uzbekistan</div>
+            <div class="info-item"><i class="fas fa-clock"></i> Monday–Friday, 9:00–18:00 (UZT)</div>
+            <div style="margin-top:48px;text-align:center">
+                <button class="btn-lg" onclick="openMessage()">Message us on Telegram →</button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+                FOOTER SECTION
+═══════════════════════════════════════════ -->
+<footer>
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>Codesta</h4>
+                <p style="font-size:15px;line-height:1.7;margin-bottom:20px">Crafting digital products since 2015. We help companies design, build, and scale world‑class software solutions.</p>
+                <p style="font-size:15px">📞 +998 95 572 77 77<br>📧 hello@codesta.ai<br>📍 Tashkent, Uzbekistan</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="Telegram"><i class="fab fa-telegram"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Services</h4>
+                <a href="#" onclick="scrollToSection('services')">Web Development</a>
+                <a href="#" onclick="scrollToSection('services')">Mobile Apps</a>
+                <a href="#" onclick="scrollToSection('services')">AI & Machine Learning</a>
+                <a href="#" onclick="scrollToSection('services')">UI/UX Design</a>
+                <a href="#" onclick="scrollToSection('services')">Cloud & DevOps</a>
+                <a href="#" onclick="scrollToSection('services')">Digital Consulting</a>
+            </div>
+            <div class="footer-col">
+                <h4>Company</h4>
+                <a href="#" onclick="scrollToSection('team')">Our Team</a>
+                <a href="#" onclick="scrollToSection('process')">Our Process</a>
+                <a href="#" onclick="scrollToSection('portfolio')">Portfolio</a>
+                <a href="#" onclick="scrollToSection('pricing')">Pricing</a>
+                <a href="#" onclick="scrollToSection('blog')">Blog</a>
+                <a href="#" onclick="scrollToSection('contact')">Contact</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+                <a href="#">Cookie Policy</a>
+                <a href="#">Data Processing</a>
+                <a href="#">SLA Agreement</a>
+            </div>
+        </div>
+        <div class="footer-bottom">© 2026 Codesta. All rights reserved. Designed with precision in Tashkent, Uzbekistan.</div>
+    </div>
+</footer>
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+    // Initialize AOS animations
+    AOS.init({duration:700,once:true});
+
+    // Navbar scroll effect
+    window.addEventListener('scroll',()=>{
+        document.getElementById('navbar').classList.toggle('scrolled',window.scrollY>30);
+    });
+
+    // Mobile menu toggle
+    const hamburger=document.getElementById('hamburger');
+    const navLinks=document.getElementById('navLinks');
+    hamburger.addEventListener('click',()=>{
+        hamburger.classList.toggle('active');
+        navLinks.classList.toggle('open');
+    });
+
+    // Dropdown toggle for Services menu
+    function toggleDropdown(e){
+        e.preventDefault();
+        e.stopPropagation();
+        const menu=e.target.closest('.dropdown').querySelector('.dropdown-menu');
+        document.querySelectorAll('.dropdown-menu.show').forEach(m=>{
+            if(m!==menu)m.classList.remove('show');
+        });
+        menu.classList.toggle('show');
+    }
+
+    // Close all dropdowns when clicking outside
+    document.addEventListener('click',()=>{
+        document.querySelectorAll('.dropdown-menu.show').forEach(m=>m.classList.remove('show'));
+    });
+
+    // Close mobile menu when any link is clicked
+    navLinks.querySelectorAll('a, button').forEach(link=>{
+        link.addEventListener('click',()=>{
+            if(navLinks.classList.contains('open')){
+                navLinks.classList.remove('open');
+                hamburger.classList.remove('active');
+            }
+        });
+    });
+
+    // Smooth scroll to section
+    function scrollToSection(id){
+        const element=document.getElementById(id);
+        if(element){
+            element.scrollIntoView({behavior:'smooth'});
+            if(navLinks.classList.contains('open')){
+                navLinks.classList.remove('open');
+                hamburger.classList.remove('active');
+            }
+        }
+    }
+
+    // Open Telegram chat
+    function openMessage(){
+        window.open('https://t.me/CodestaSupport','_blank');
+    }
+
+    window.scrollToSection=scrollToSection;
+    window.openMessage=openMessage;
+    window.toggleDropdown=toggleDropdown;
+
+    // Keyboard support
+    document.addEventListener('keydown',(e)=>{
+        if(e.key==='Escape'){
+            document.querySelectorAll('.dropdown-menu.show').forEach(m=>m.classList.remove('show'));
+            if(navLinks.classList.contains('open')){
+                navLinks.classList.remove('open');
+                hamburger.classList.remove('active');
+            }
+        }
+    });
+
+    console.log('🚀 Codesta — Digital Products That Drive Growth');
+    console.log('📞 Contact: +998 95 572 77 77');
+    console.log('📧 Email: hello@codesta.ai');
+    console.log('✅ All systems ready.');
+</script>
+</body>
+</html>
